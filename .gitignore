@@ -1,0 +1,13 @@
+.upstream/
+**/bin/
+**/obj/
+artifacts/
+BenchmarkDotNet.Artifacts/
+*.user
+*.suo
+.vs/
+.idea/
+*.tachiom
+__pycache__/
+.venv/
+TestResults/

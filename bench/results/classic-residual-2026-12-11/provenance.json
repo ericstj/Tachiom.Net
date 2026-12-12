@@ -1,0 +1,62 @@
+[
+  {
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\artifacts\\build-profile-growth\\Hnsw.Net.dll",
+    "sha256": "32B1508C214F3F91F1AF8BBC0E51E8BCA9D14E864D6F635516CBC5EE846F9688"
+  },
+  {
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\artifacts\\build-profile-growth\\Microsoft.Extensions.AI.Abstractions.dll",
+    "sha256": "9BE438464B011AA325C93307EADB72DB2998F72287BCAB5875AE9F67327E631F"
+  },
+  {
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\artifacts\\build-profile-growth\\Microsoft.Extensions.VectorData.Abstractions.dll",
+    "sha256": "DBF2711B7C2CBB31B78431AA2F6D63DA27857AEA6C042246DC92F3AF424D97C9"
+  },
+  {
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\artifacts\\build-profile-growth\\System.Numerics.Tensors.dll",
+    "sha256": "2A482195CD58352FC844B3F45628E7C4056187EBE2753E64EC53795ABFF3B9EA"
+  },
+  {
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\artifacts\\build-profile-growth\\Tachiom.BuildProfile.dll",
+    "sha256": "5101302731E6F0D566B1C2EACD7FB3AC5A007A0DF165174EE08547CBE7CD1DB0"
+  },
+  {
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\artifacts\\build-profile-classic\\Hnsw.Net.dll",
+    "sha256": "CEC2CFAB2BBC59D1D1C8EA2CF87A02770D51EE1190BD7AD20051E8408D595BE0"
+  },
+  {
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\artifacts\\build-profile-classic\\System.Numerics.Tensors.dll",
+    "sha256": "2A482195CD58352FC844B3F45628E7C4056187EBE2753E64EC53795ABFF3B9EA"
+  },
+  {
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\artifacts\\build-profile-classic\\Tachiom.BuildProfile.dll",
+    "sha256": "505C2BAB2372CAF89EA1F83E601737041FEC64B4C41019D3F5BD23F7174679F5"
+  },
+  {
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\bench\\residual-classic.ps1",
+    "sha256": "622C2024D415F0A9527433DBE9CF52871D08CAF13F56726695BE245C366D7617"
+  },
+  {
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\bench\\summarize-classic.py",
+    "sha256": "97106CE5035EA25204365B25C601C690E7A1ADC63EF8B16C1D143B882FC4876E"
+  },
+  {
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\bench\\profile-build.ps1",
+    "sha256": "C247B9205F7D08E1654DA1C6F5C3A18A0225292497E3E0E3BC2CEAA0AED8A415"
+  },
+  {
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\bench\\Tachiom.BuildProfile\\BuildProbe.cs",
+    "sha256": "B094508D859F65BEC9689DE8639166659070732E6C56A4FD8EA746E917FD5E5B"
+  },
+  {
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\bench\\Tachiom.BuildProfile\\Program.cs",
+    "sha256": "B225D763855DD783CE9F0FEB890A6ABD259DF9F67C94740830DC8F7F70F09563"
+  },
+  {
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\bench\\results\\build-callsite-2026-12-11\\growth-sources.json",
+    "sha256": "5245B8C8613526F71184A97A835896DB3AF0C8F48791EAC5A4AA2A1704ACC010"
+  },
+  {
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\bench\\results\\build-callsite-2026-12-11\\classic-sources.json",
+    "sha256": "C2E2286B2F17C87DCC2CCF1391BC086168CCC6B750AA0D2A68F3D579F36CE9DE"
+  }
+]

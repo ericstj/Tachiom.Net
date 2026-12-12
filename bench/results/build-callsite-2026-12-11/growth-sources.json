@@ -1,0 +1,66 @@
+[
+  {
+    "sha256": "7F613D9582FC5270CE8375ED53293C38707CBFFA01B1A91C5BBE83018586C2A9",
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\src\\Tachiom.Net\\CentroidAssignment.cs"
+  },
+  {
+    "sha256": "0A62B946F08272C27E9E7BC438CAF09A341419FEE1C82DDFD104B7A2474F7C60",
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\src\\Tachiom.Net\\EMeans.cs"
+  },
+  {
+    "sha256": "692FD35C074E3C91C90261E69D29CA6EB4E5DFDC9E0019EF1DDC71A5F7747D32",
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\src\\Tachiom.Net\\LambdaSearchStopCondition.cs"
+  },
+  {
+    "sha256": "892EFF1A2D9F31FBD5E27EE7078396FAEF3764E374DD185B7FA687BDB428C00D",
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\src\\Tachiom.Net\\Numerics.cs"
+  },
+  {
+    "sha256": "4C0B1E80C80C185F706E3A8D6DC00989A8CEC3E476BCBBE65C87C7E4890BCE7A",
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\src\\Tachiom.Net\\Options.cs"
+  },
+  {
+    "sha256": "157C9AFB1498E3865D58ED16AB8012DC7E58D0BD5BAF31EA7442915415B3AB0E",
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\src\\Tachiom.Net\\Persistence.cs"
+  },
+  {
+    "sha256": "B5A0D80D1E7F17CDEA519C5E326DA6B7B9207DAF56DC22A0095BC327C04BB026",
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\src\\Tachiom.Net\\TachiomIndex.cs"
+  },
+  {
+    "sha256": "8D4DD71C05150562C00AA9616FBDAE9077528A084E01B453AAD5770A1FC24E0C",
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\src\\Tachiom.Net\\TokenAwareClustering.cs"
+  },
+  {
+    "sha256": "60A960DB074859E10A3744048E2C7FAE6D7900613F494BEEEAF28D4E1C45768B",
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\src\\Tachiom.Net\\TrainingRandom.cs"
+  },
+  {
+    "sha256": "0D3A34783905AE81E4D785F103DBABDDB396F0583BCFDFC126A10D4AECEB247B",
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\src\\Tachiom.Net\\TrainingSampling.cs"
+  },
+  {
+    "sha256": "B094508D859F65BEC9689DE8639166659070732E6C56A4FD8EA746E917FD5E5B",
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\bench\\Tachiom.BuildProfile\\BuildProbe.cs"
+  },
+  {
+    "sha256": "B225D763855DD783CE9F0FEB890A6ABD259DF9F67C94740830DC8F7F70F09563",
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\bench\\Tachiom.BuildProfile\\Program.cs"
+  },
+  {
+    "sha256": "C247B9205F7D08E1654DA1C6F5C3A18A0225292497E3E0E3BC2CEAA0AED8A415",
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\bench\\profile-build.ps1"
+  },
+  {
+    "sha256": "E73F74483923F3253D9E22751DB5259385B4EB5896225C44023DB03C6FB5F7E7",
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\artifacts\\build-profile-src\\CentroidAssignment.cs"
+  },
+  {
+    "sha256": "DE2A2B5F3C1B537CA1FFF6EFBC0EA455FECE84C810697C90856BDB83875FBA22",
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\artifacts\\build-profile-src\\TachiomIndex.cs"
+  },
+  {
+    "sha256": "32B1508C214F3F91F1AF8BBC0E51E8BCA9D14E864D6F635516CBC5EE846F9688",
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\artifacts\\perf-growth\\Hnsw.Net.dll"
+  }
+]

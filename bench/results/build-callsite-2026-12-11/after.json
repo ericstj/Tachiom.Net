@@ -1,0 +1,441 @@
+{
+  "runtime": ".NET 10.0.16",
+  "processor_count": 1,
+  "vector_float_width": 8,
+  "results": [
+    {
+      "tier": "small",
+      "mode": "pretrained",
+      "dimension": 16,
+      "documents": 128,
+      "tokens": 1017,
+      "centroids": 32,
+      "samples": [
+        {
+          "process_allocated_bytes": 212928,
+          "measurement": {
+            "graphs": [
+              {
+                "stage": "routing",
+                "dimension": 16,
+                "vectors": 32,
+                "m": 32,
+                "construction_ef": 200,
+                "search_ef": 64
+              }
+            ],
+            "operations": {
+              "routing.graph.constructor": {
+                "calls": 1,
+                "elapsed_ms": 0.1448,
+                "allocated_bytes": 936,
+                "max_call_allocated_bytes": 936
+              },
+              "routing.graph.add": {
+                "calls": 32,
+                "elapsed_ms": 0.1563,
+                "allocated_bytes": 24600,
+                "max_call_allocated_bytes": 5080
+              },
+              "routing.graph.build": {
+                "calls": 1,
+                "elapsed_ms": 0.3187,
+                "allocated_bytes": 25768,
+                "max_call_allocated_bytes": 25768
+              },
+              "build.total": {
+                "calls": 1,
+                "elapsed_ms": 2.5984,
+                "allocated_bytes": 212632,
+                "max_call_allocated_bytes": 212632
+              }
+            }
+          }
+        },
+        {
+          "process_allocated_bytes": 212488,
+          "measurement": {
+            "graphs": [
+              {
+                "stage": "routing",
+                "dimension": 16,
+                "vectors": 32,
+                "m": 32,
+                "construction_ef": 200,
+                "search_ef": 64
+              }
+            ],
+            "operations": {
+              "routing.graph.constructor": {
+                "calls": 1,
+                "elapsed_ms": 0.0028,
+                "allocated_bytes": 936,
+                "max_call_allocated_bytes": 936
+              },
+              "routing.graph.add": {
+                "calls": 32,
+                "elapsed_ms": 0.097,
+                "allocated_bytes": 24600,
+                "max_call_allocated_bytes": 5080
+              },
+              "routing.graph.build": {
+                "calls": 1,
+                "elapsed_ms": 0.1015,
+                "allocated_bytes": 25632,
+                "max_call_allocated_bytes": 25632
+              },
+              "build.total": {
+                "calls": 1,
+                "elapsed_ms": 2.0379,
+                "allocated_bytes": 212440,
+                "max_call_allocated_bytes": 212440
+              }
+            }
+          }
+        },
+        {
+          "process_allocated_bytes": 212488,
+          "measurement": {
+            "graphs": [
+              {
+                "stage": "routing",
+                "dimension": 16,
+                "vectors": 32,
+                "m": 32,
+                "construction_ef": 200,
+                "search_ef": 64
+              }
+            ],
+            "operations": {
+              "routing.graph.constructor": {
+                "calls": 1,
+                "elapsed_ms": 0.0023,
+                "allocated_bytes": 936,
+                "max_call_allocated_bytes": 936
+              },
+              "routing.graph.add": {
+                "calls": 32,
+                "elapsed_ms": 0.1006,
+                "allocated_bytes": 24600,
+                "max_call_allocated_bytes": 5080
+              },
+              "routing.graph.build": {
+                "calls": 1,
+                "elapsed_ms": 0.1052,
+                "allocated_bytes": 25632,
+                "max_call_allocated_bytes": 25632
+              },
+              "build.total": {
+                "calls": 1,
+                "elapsed_ms": 1.9973,
+                "allocated_bytes": 212440,
+                "max_call_allocated_bytes": 212440
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tier": "large",
+      "mode": "trained-ann",
+      "dimension": 64,
+      "documents": 2048,
+      "tokens": 16374,
+      "centroids": 128,
+      "samples": [
+        {
+          "process_allocated_bytes": 27772704,
+          "measurement": {
+            "graphs": [
+              {
+                "stage": "assignment",
+                "dimension": 64,
+                "vectors": 128,
+                "m": 32,
+                "construction_ef": 200,
+                "search_ef": 16
+              },
+              {
+                "stage": "assignment",
+                "dimension": 64,
+                "vectors": 128,
+                "m": 32,
+                "construction_ef": 200,
+                "search_ef": 16
+              },
+              {
+                "stage": "assignment",
+                "dimension": 64,
+                "vectors": 128,
+                "m": 32,
+                "construction_ef": 200,
+                "search_ef": 16
+              },
+              {
+                "stage": "assignment",
+                "dimension": 64,
+                "vectors": 128,
+                "m": 32,
+                "construction_ef": 200,
+                "search_ef": 16
+              },
+              {
+                "stage": "routing",
+                "dimension": 64,
+                "vectors": 128,
+                "m": 32,
+                "construction_ef": 200,
+                "search_ef": 64
+              }
+            ],
+            "operations": {
+              "assignment.graph.constructor": {
+                "calls": 4,
+                "elapsed_ms": 0.0354,
+                "allocated_bytes": 3744,
+                "max_call_allocated_bytes": 936
+              },
+              "assignment.graph.add": {
+                "calls": 512,
+                "elapsed_ms": 90.5289,
+                "allocated_bytes": 1013032,
+                "max_call_allocated_bytes": 40920
+              },
+              "assignment.graph.build": {
+                "calls": 4,
+                "elapsed_ms": 90.6311,
+                "allocated_bytes": 1017160,
+                "max_call_allocated_bytes": 255568
+              },
+              "assignment.search": {
+                "calls": 40950,
+                "elapsed_ms": 245.2642,
+                "allocated_bytes": 14414400,
+                "max_call_allocated_bytes": 352
+              },
+              "routing.graph.constructor": {
+                "calls": 1,
+                "elapsed_ms": 0.0041,
+                "allocated_bytes": 936,
+                "max_call_allocated_bytes": 936
+              },
+              "routing.graph.add": {
+                "calls": 128,
+                "elapsed_ms": 20.9923,
+                "allocated_bytes": 253392,
+                "max_call_allocated_bytes": 40920
+              },
+              "routing.graph.build": {
+                "calls": 1,
+                "elapsed_ms": 21.0082,
+                "allocated_bytes": 254424,
+                "max_call_allocated_bytes": 254424
+              },
+              "build.total": {
+                "calls": 1,
+                "elapsed_ms": 412.0233,
+                "allocated_bytes": 27772128,
+                "max_call_allocated_bytes": 27772128
+              }
+            }
+          }
+        },
+        {
+          "process_allocated_bytes": 27772304,
+          "measurement": {
+            "graphs": [
+              {
+                "stage": "assignment",
+                "dimension": 64,
+                "vectors": 128,
+                "m": 32,
+                "construction_ef": 200,
+                "search_ef": 16
+              },
+              {
+                "stage": "assignment",
+                "dimension": 64,
+                "vectors": 128,
+                "m": 32,
+                "construction_ef": 200,
+                "search_ef": 16
+              },
+              {
+                "stage": "assignment",
+                "dimension": 64,
+                "vectors": 128,
+                "m": 32,
+                "construction_ef": 200,
+                "search_ef": 16
+              },
+              {
+                "stage": "assignment",
+                "dimension": 64,
+                "vectors": 128,
+                "m": 32,
+                "construction_ef": 200,
+                "search_ef": 16
+              },
+              {
+                "stage": "routing",
+                "dimension": 64,
+                "vectors": 128,
+                "m": 32,
+                "construction_ef": 200,
+                "search_ef": 64
+              }
+            ],
+            "operations": {
+              "assignment.graph.constructor": {
+                "calls": 4,
+                "elapsed_ms": 0.0344,
+                "allocated_bytes": 3744,
+                "max_call_allocated_bytes": 936
+              },
+              "assignment.graph.add": {
+                "calls": 512,
+                "elapsed_ms": 88.2573,
+                "allocated_bytes": 1013032,
+                "max_call_allocated_bytes": 40920
+              },
+              "assignment.graph.build": {
+                "calls": 4,
+                "elapsed_ms": 88.3601,
+                "allocated_bytes": 1017160,
+                "max_call_allocated_bytes": 255568
+              },
+              "assignment.search": {
+                "calls": 40950,
+                "elapsed_ms": 236.6392,
+                "allocated_bytes": 14414400,
+                "max_call_allocated_bytes": 352
+              },
+              "routing.graph.constructor": {
+                "calls": 1,
+                "elapsed_ms": 0.0049,
+                "allocated_bytes": 936,
+                "max_call_allocated_bytes": 936
+              },
+              "routing.graph.add": {
+                "calls": 128,
+                "elapsed_ms": 21.8371,
+                "allocated_bytes": 253392,
+                "max_call_allocated_bytes": 40920
+              },
+              "routing.graph.build": {
+                "calls": 1,
+                "elapsed_ms": 21.8552,
+                "allocated_bytes": 254424,
+                "max_call_allocated_bytes": 254424
+              },
+              "build.total": {
+                "calls": 1,
+                "elapsed_ms": 406.7048,
+                "allocated_bytes": 27772280,
+                "max_call_allocated_bytes": 27772280
+              }
+            }
+          }
+        },
+        {
+          "process_allocated_bytes": 27772088,
+          "measurement": {
+            "graphs": [
+              {
+                "stage": "assignment",
+                "dimension": 64,
+                "vectors": 128,
+                "m": 32,
+                "construction_ef": 200,
+                "search_ef": 16
+              },
+              {
+                "stage": "assignment",
+                "dimension": 64,
+                "vectors": 128,
+                "m": 32,
+                "construction_ef": 200,
+                "search_ef": 16
+              },
+              {
+                "stage": "assignment",
+                "dimension": 64,
+                "vectors": 128,
+                "m": 32,
+                "construction_ef": 200,
+                "search_ef": 16
+              },
+              {
+                "stage": "assignment",
+                "dimension": 64,
+                "vectors": 128,
+                "m": 32,
+                "construction_ef": 200,
+                "search_ef": 16
+              },
+              {
+                "stage": "routing",
+                "dimension": 64,
+                "vectors": 128,
+                "m": 32,
+                "construction_ef": 200,
+                "search_ef": 64
+              }
+            ],
+            "operations": {
+              "assignment.graph.constructor": {
+                "calls": 4,
+                "elapsed_ms": 0.0452,
+                "allocated_bytes": 3744,
+                "max_call_allocated_bytes": 936
+              },
+              "assignment.graph.add": {
+                "calls": 512,
+                "elapsed_ms": 93.7562,
+                "allocated_bytes": 1013032,
+                "max_call_allocated_bytes": 40920
+              },
+              "assignment.graph.build": {
+                "calls": 4,
+                "elapsed_ms": 93.8795,
+                "allocated_bytes": 1017160,
+                "max_call_allocated_bytes": 255568
+              },
+              "assignment.search": {
+                "calls": 40950,
+                "elapsed_ms": 255.517,
+                "allocated_bytes": 14414400,
+                "max_call_allocated_bytes": 352
+              },
+              "routing.graph.constructor": {
+                "calls": 1,
+                "elapsed_ms": 0.0045,
+                "allocated_bytes": 936,
+                "max_call_allocated_bytes": 936
+              },
+              "routing.graph.add": {
+                "calls": 128,
+                "elapsed_ms": 23.6038,
+                "allocated_bytes": 253392,
+                "max_call_allocated_bytes": 40920
+              },
+              "routing.graph.build": {
+                "calls": 1,
+                "elapsed_ms": 23.6204,
+                "allocated_bytes": 254424,
+                "max_call_allocated_bytes": 254424
+              },
+              "build.total": {
+                "calls": 1,
+                "elapsed_ms": 433.821,
+                "allocated_bytes": 27772040,
+                "max_call_allocated_bytes": 27772040
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

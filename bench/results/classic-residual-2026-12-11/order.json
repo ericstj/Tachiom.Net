@@ -1,0 +1,15 @@
+{
+  "order": [
+    "growth",
+    "classic",
+    "classic",
+    "growth",
+    "growth",
+    "classic",
+    "classic",
+    "growth"
+  ],
+  "selection": "Fixed ABBA ABBA, all samples retained",
+  "warm_builds_per_case": 1,
+  "build_samples_per_process": 3
+}

@@ -1,0 +1,106 @@
+[
+  {
+    "sha256": "7F613D9582FC5270CE8375ED53293C38707CBFFA01B1A91C5BBE83018586C2A9",
+    "path": "src\\Tachiom.Net\\CentroidAssignment.cs"
+  },
+  {
+    "sha256": "0A62B946F08272C27E9E7BC438CAF09A341419FEE1C82DDFD104B7A2474F7C60",
+    "path": "src\\Tachiom.Net\\EMeans.cs"
+  },
+  {
+    "sha256": "692FD35C074E3C91C90261E69D29CA6EB4E5DFDC9E0019EF1DDC71A5F7747D32",
+    "path": "src\\Tachiom.Net\\LambdaSearchStopCondition.cs"
+  },
+  {
+    "sha256": "892EFF1A2D9F31FBD5E27EE7078396FAEF3764E374DD185B7FA687BDB428C00D",
+    "path": "src\\Tachiom.Net\\Numerics.cs"
+  },
+  {
+    "sha256": "4C0B1E80C80C185F706E3A8D6DC00989A8CEC3E476BCBBE65C87C7E4890BCE7A",
+    "path": "src\\Tachiom.Net\\Options.cs"
+  },
+  {
+    "sha256": "157C9AFB1498E3865D58ED16AB8012DC7E58D0BD5BAF31EA7442915415B3AB0E",
+    "path": "src\\Tachiom.Net\\Persistence.cs"
+  },
+  {
+    "sha256": "63FCE3073B9DE5E3FED9E2CEF4C743803E64E707B9677E0B9960F722176EE937",
+    "path": "src\\Tachiom.Net\\TachiomIndex.cs"
+  },
+  {
+    "sha256": "8D4DD71C05150562C00AA9616FBDAE9077528A084E01B453AAD5770A1FC24E0C",
+    "path": "src\\Tachiom.Net\\TokenAwareClustering.cs"
+  },
+  {
+    "sha256": "60A960DB074859E10A3744048E2C7FAE6D7900613F494BEEEAF28D4E1C45768B",
+    "path": "src\\Tachiom.Net\\TrainingRandom.cs"
+  },
+  {
+    "sha256": "0D3A34783905AE81E4D785F103DBABDDB396F0583BCFDFC126A10D4AECEB247B",
+    "path": "src\\Tachiom.Net\\TrainingSampling.cs"
+  },
+  {
+    "sha256": "B80AE39661B3F81277374002C76616DA995908C145B2335094598011AD8AF98D",
+    "path": "bench\\Tachiom.Benchmarks\\Program.cs"
+  },
+  {
+    "sha256": "042A925EE6452BE472B9B2E21366270ACF3F989276FB3C47E082383B59F0E6B8",
+    "path": "bench\\native.rs"
+  },
+  {
+    "sha256": "850BB12BCF6C50ED377601028B1FFE566E76768BD732BBB4FF3D2D25FEE6045C",
+    "path": "bench\\compare.py"
+  },
+  {
+    "sha256": "2073651A43ECE49FAD73AD826DA572402E7C150AC871BD2149699BB33F26A172",
+    "path": "Hnsw.Net\\BaseSearchStopCondition.cs"
+  },
+  {
+    "sha256": "69A5B58DEE73563B1C68CD909326568BB9B80B42118B181E4F4569F823B31F47",
+    "path": "Hnsw.Net\\BruteForceIndex.cs"
+  },
+  {
+    "sha256": "4FECD74B6D86DCB91F2F6E8524CB69AD0B3AF1AD0B79A501EDBD562B30B16AC3",
+    "path": "Hnsw.Net\\DistanceMetric.cs"
+  },
+  {
+    "sha256": "25DAD418140A932B4057B0FE4E78F03BACB09FDB2E6C840D103B7B8E9D2CF5E2",
+    "path": "Hnsw.Net\\HnswIndex.cs"
+  },
+  {
+    "sha256": "928930BD9DF2D1C699A2B76CE645EFCC52776EB66B26A11F21B05DA8BBB8025C",
+    "path": "Hnsw.Net\\VectorData\\HnswCollection.cs"
+  },
+  {
+    "sha256": "91D6E036FCB129C26120EA8EAA305184B018FA306A270675EA82558B40BAADFC",
+    "path": "Hnsw.Net\\VectorData\\HnswCollectionData.cs"
+  },
+  {
+    "sha256": "CE4F21FCD9AF54ED792FC380272E19104A1061C678612D81FB4B06F0A5872526",
+    "path": "Hnsw.Net\\VectorData\\HnswCollectionOptions.cs"
+  },
+  {
+    "sha256": "7DFA7DAEA5DB785EA0BB0542A6B6EC0DE153CFD3A41D28D10EE482911CFE5BEE",
+    "path": "Hnsw.Net\\VectorData\\HnswConstants.cs"
+  },
+  {
+    "sha256": "7864B98601EDE6EAFD4B412B767562DD8622889AE45A3FE5816975D4428E2E05",
+    "path": "Hnsw.Net\\VectorData\\HnswDistanceMapping.cs"
+  },
+  {
+    "sha256": "024D33371512BFBB60BFC0FADA77BEE3E024EB93F7F49DD9ACB47F5E38DA8992",
+    "path": "Hnsw.Net\\VectorData\\HnswModelBuilder.cs"
+  },
+  {
+    "sha256": "EACE7C0E9301A82D0AC3F70B1B612ACDA9072A7845390B74F68D96CAD3E82FD5",
+    "path": "Hnsw.Net\\VectorData\\HnswVectorStore.cs"
+  },
+  {
+    "sha256": "B4EF093C99FFADD4411913A3276DAA56F45543032404ED095C2FCEAD6336AFC2",
+    "path": "Hnsw.Net\\VectorData\\HnswVectorStoreOptions.cs"
+  },
+  {
+    "sha256": "4510343ACEFF1ACF59258539BE050AAE896B0100692B5E756BACA0DDD923AD11",
+    "path": ".upstream\\Cargo.lock"
+  }
+]

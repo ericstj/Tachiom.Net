@@ -1,0 +1,490 @@
+{
+  "hardware": {
+    "Name": "13th Gen Intel(R) Core(TM) i7-13800H",
+    "NumberOfCores": 14,
+    "NumberOfLogicalProcessors": 20
+  },
+  "platform": "Windows-11-10.0.26200-SP0",
+  "tachiom_commit": "61e52e13a4545b003eed02886b38bf58bdfd422b",
+  "kannolo_commit": "8757ca3a0b9f739c993629f1c3849d15388144fa",
+  "inputs": {
+    "seed": 20261211,
+    "queries": 64,
+    "k": 10,
+    "tiers": [
+      {
+        "name": "small",
+        "documents": 128,
+        "dimension": 16,
+        "coarse_centroids": 32,
+        "tokens": 1017,
+        "query_tokens": 3,
+        "sha256": "7c4272a84062d6ea58bfd9b82446f15bef46896145108c8ab0657ccf1e33dd48"
+      },
+      {
+        "name": "medium",
+        "documents": 512,
+        "dimension": 32,
+        "coarse_centroids": 64,
+        "tokens": 4092,
+        "query_tokens": 4,
+        "sha256": "f675986d81d6c2cbd8ab84ff9508dc07d2fa89815ce0be5071229a7d247e3627"
+      },
+      {
+        "name": "large",
+        "documents": 2048,
+        "dimension": 64,
+        "coarse_centroids": 128,
+        "tokens": 16374,
+        "query_tokens": 6,
+        "sha256": "6e46b8d4405b95a13045c49f4ee62d1d1e4734809ba47bb3907bbe7892fd71be"
+      }
+    ],
+    "numpy": "1.26.4"
+  },
+  "threads": 1,
+  "repetitions": {
+    "build": 3,
+    "load": 3,
+    "query_sweeps": 5,
+    "queries_per_sweep": 64
+  },
+  "managed_isa": {
+    "vector_float_width": 8,
+    "avx2": true,
+    "avx512f": false
+  },
+  "before_after_quality": [
+    {
+      "tier": "small",
+      "mode": "pretrained",
+      "same_ranked_ids": true,
+      "same_scores": true
+    },
+    {
+      "tier": "small",
+      "mode": "trained-flat",
+      "same_ranked_ids": true,
+      "same_scores": true
+    },
+    {
+      "tier": "small",
+      "mode": "trained-ann",
+      "same_ranked_ids": true,
+      "same_scores": true
+    },
+    {
+      "tier": "medium",
+      "mode": "pretrained",
+      "same_ranked_ids": true,
+      "same_scores": true
+    },
+    {
+      "tier": "medium",
+      "mode": "trained-flat",
+      "same_ranked_ids": true,
+      "same_scores": true
+    },
+    {
+      "tier": "medium",
+      "mode": "trained-ann",
+      "same_ranked_ids": true,
+      "same_scores": true
+    },
+    {
+      "tier": "large",
+      "mode": "pretrained",
+      "same_ranked_ids": true,
+      "same_scores": true
+    },
+    {
+      "tier": "large",
+      "mode": "trained-flat",
+      "same_ranked_ids": true,
+      "same_scores": true
+    },
+    {
+      "tier": "large",
+      "mode": "trained-ann",
+      "same_ranked_ids": true,
+      "same_scores": true
+    }
+  ],
+  "environment": {
+    "RAYON_NUM_THREADS": "1",
+    "DOTNET_PROCESSOR_COUNT": "1",
+    "DOTNET_TieredCompilation": "0",
+    "RUSTFLAGS": "-C target-cpu=native"
+  },
+  "results": [
+    {
+      "tier": "small",
+      "mode": "pretrained",
+      "implementation": "managed",
+      "build_median_ms": 2.0618,
+      "load_median_ms": 0.2128,
+      "query_median_us": 56.0,
+      "query_p95_us": 62.08500000000002,
+      "timed_calls_per_second": 17310.022503029253,
+      "recall_at_10": 1.0,
+      "cross_implementation_overlap_at_10": 1.0,
+      "index_bytes": 27170,
+      "managed_allocated_bytes_per_query": 2147.875
+    },
+    {
+      "tier": "small",
+      "mode": "pretrained",
+      "implementation": "native",
+      "build_median_ms": 2.8154,
+      "load_median_ms": 0.0103,
+      "query_median_us": 113.4,
+      "query_p95_us": 159.13,
+      "timed_calls_per_second": 8291.938421992292,
+      "recall_at_10": 1.0,
+      "cross_implementation_overlap_at_10": 1.0,
+      "index_bytes": 35060
+    },
+    {
+      "tier": "small",
+      "mode": "pretrained",
+      "implementation": "baseline",
+      "build_median_ms": 19.0252,
+      "load_median_ms": 0.3836,
+      "query_median_us": 50.2,
+      "query_p95_us": 57.97000000000001,
+      "timed_calls_per_second": 19499.710551171505,
+      "recall_at_10": 1.0,
+      "cross_implementation_overlap_at_10": 1.0,
+      "index_bytes": 27170,
+      "managed_allocated_bytes_per_query": 2147.875
+    },
+    {
+      "tier": "small",
+      "mode": "trained-flat",
+      "implementation": "managed",
+      "build_median_ms": 8.3087,
+      "load_median_ms": 0.1588,
+      "query_median_us": 55.849999999999994,
+      "query_p95_us": 61.405,
+      "timed_calls_per_second": 17426.726062758,
+      "recall_at_10": 0.9546875,
+      "cross_implementation_overlap_at_10": 1.0,
+      "index_bytes": 27170,
+      "managed_allocated_bytes_per_query": 2156.5
+    },
+    {
+      "tier": "small",
+      "mode": "trained-flat",
+      "implementation": "native",
+      "build_median_ms": 9.3303,
+      "load_median_ms": 0.011,
+      "query_median_us": 99.69999999999999,
+      "query_p95_us": 135.01,
+      "timed_calls_per_second": 9842.216959370098,
+      "recall_at_10": 0.9546875,
+      "cross_implementation_overlap_at_10": 1.0,
+      "index_bytes": 35088
+    },
+    {
+      "tier": "small",
+      "mode": "trained-flat",
+      "implementation": "baseline",
+      "build_median_ms": 74.7615,
+      "load_median_ms": 18.6366,
+      "query_median_us": 54.55,
+      "query_p95_us": 65.115,
+      "timed_calls_per_second": 17555.890824303937,
+      "recall_at_10": 0.9546875,
+      "cross_implementation_overlap_at_10": 1.0,
+      "index_bytes": 27170,
+      "managed_allocated_bytes_per_query": 2156.5
+    },
+    {
+      "tier": "small",
+      "mode": "trained-ann",
+      "implementation": "managed",
+      "build_median_ms": 17.5666,
+      "load_median_ms": 0.1492,
+      "query_median_us": 51.1,
+      "query_p95_us": 59.120000000000005,
+      "timed_calls_per_second": 18731.085993245102,
+      "recall_at_10": 0.9546875,
+      "cross_implementation_overlap_at_10": 1.0,
+      "index_bytes": 27170,
+      "managed_allocated_bytes_per_query": 2156.5
+    },
+    {
+      "tier": "small",
+      "mode": "trained-ann",
+      "implementation": "native",
+      "build_median_ms": 18.7988,
+      "load_median_ms": 0.0103,
+      "query_median_us": 89.65,
+      "query_p95_us": 124.905,
+      "timed_calls_per_second": 10442.12614741019,
+      "recall_at_10": 0.9546875,
+      "cross_implementation_overlap_at_10": 1.0,
+      "index_bytes": 35088
+    },
+    {
+      "tier": "small",
+      "mode": "trained-ann",
+      "implementation": "baseline",
+      "build_median_ms": 135.9147,
+      "load_median_ms": 18.8657,
+      "query_median_us": 59.55,
+      "query_p95_us": 66.405,
+      "timed_calls_per_second": 16624.240220271182,
+      "recall_at_10": 0.9546875,
+      "cross_implementation_overlap_at_10": 1.0,
+      "index_bytes": 27170,
+      "managed_allocated_bytes_per_query": 2156.5
+    },
+    {
+      "tier": "medium",
+      "mode": "pretrained",
+      "implementation": "managed",
+      "build_median_ms": 7.9389,
+      "load_median_ms": 0.6974,
+      "query_median_us": 155.1,
+      "query_p95_us": 196.155,
+      "timed_calls_per_second": 6173.887542638411,
+      "recall_at_10": 1.0,
+      "cross_implementation_overlap_at_10": 1.0,
+      "index_bytes": 75834,
+      "managed_allocated_bytes_per_query": 4829.125
+    },
+    {
+      "tier": "medium",
+      "mode": "pretrained",
+      "implementation": "native",
+      "build_median_ms": 13.3584,
+      "load_median_ms": 0.0287,
+      "query_median_us": 236.0,
+      "query_p95_us": 284.12,
+      "timed_calls_per_second": 4157.420736175277,
+      "recall_at_10": 1.0,
+      "cross_implementation_overlap_at_10": 1.0,
+      "index_bytes": 106417
+    },
+    {
+      "tier": "medium",
+      "mode": "pretrained",
+      "implementation": "baseline",
+      "build_median_ms": 25.3349,
+      "load_median_ms": 0.7731,
+      "query_median_us": 144.9,
+      "query_p95_us": 173.0,
+      "timed_calls_per_second": 6724.751709557973,
+      "recall_at_10": 1.0,
+      "cross_implementation_overlap_at_10": 1.0,
+      "index_bytes": 75834,
+      "managed_allocated_bytes_per_query": 4829.125
+    },
+    {
+      "tier": "medium",
+      "mode": "trained-flat",
+      "implementation": "managed",
+      "build_median_ms": 16.9895,
+      "load_median_ms": 0.5417,
+      "query_median_us": 150.05,
+      "query_p95_us": 184.26,
+      "timed_calls_per_second": 6420.094897027696,
+      "recall_at_10": 0.8359375,
+      "cross_implementation_overlap_at_10": 1.0,
+      "index_bytes": 75834,
+      "managed_allocated_bytes_per_query": 4829.125
+    },
+    {
+      "tier": "medium",
+      "mode": "trained-flat",
+      "implementation": "native",
+      "build_median_ms": 21.584,
+      "load_median_ms": 0.026699999999999998,
+      "query_median_us": 209.9,
+      "query_p95_us": 255.53499999999997,
+      "timed_calls_per_second": 4490.761661245007,
+      "recall_at_10": 0.8359375,
+      "cross_implementation_overlap_at_10": 1.0,
+      "index_bytes": 106565
+    },
+    {
+      "tier": "medium",
+      "mode": "trained-flat",
+      "implementation": "baseline",
+      "build_median_ms": 64.6467,
+      "load_median_ms": 18.9335,
+      "query_median_us": 157.35000000000002,
+      "query_p95_us": 190.05,
+      "timed_calls_per_second": 6159.010247053299,
+      "recall_at_10": 0.8359375,
+      "cross_implementation_overlap_at_10": 1.0,
+      "index_bytes": 75834,
+      "managed_allocated_bytes_per_query": 4829.125
+    },
+    {
+      "tier": "medium",
+      "mode": "trained-ann",
+      "implementation": "managed",
+      "build_median_ms": 74.4664,
+      "load_median_ms": 0.5564,
+      "query_median_us": 149.0,
+      "query_p95_us": 174.66,
+      "timed_calls_per_second": 6533.852502363417,
+      "recall_at_10": 0.8359375,
+      "cross_implementation_overlap_at_10": 1.0,
+      "index_bytes": 75834,
+      "managed_allocated_bytes_per_query": 4829.125
+    },
+    {
+      "tier": "medium",
+      "mode": "trained-ann",
+      "implementation": "native",
+      "build_median_ms": 98.54129999999999,
+      "load_median_ms": 0.0293,
+      "query_median_us": 213.4,
+      "query_p95_us": 269.77000000000004,
+      "timed_calls_per_second": 4246.63951471527,
+      "recall_at_10": 0.8359375,
+      "cross_implementation_overlap_at_10": 1.0,
+      "index_bytes": 106565
+    },
+    {
+      "tier": "medium",
+      "mode": "trained-ann",
+      "implementation": "baseline",
+      "build_median_ms": 200.1451,
+      "load_median_ms": 19.6304,
+      "query_median_us": 176.5,
+      "query_p95_us": 228.56000000000006,
+      "timed_calls_per_second": 5413.892046992583,
+      "recall_at_10": 0.8359375,
+      "cross_implementation_overlap_at_10": 1.0,
+      "index_bytes": 75834,
+      "managed_allocated_bytes_per_query": 4829.125
+    },
+    {
+      "tier": "large",
+      "mode": "pretrained",
+      "implementation": "managed",
+      "build_median_ms": 64.7752,
+      "load_median_ms": 21.5889,
+      "query_median_us": 282.4,
+      "query_p95_us": 352.615,
+      "timed_calls_per_second": 3424.126179049698,
+      "recall_at_10": 0.9984375,
+      "cross_implementation_overlap_at_10": 1.0,
+      "index_bytes": 237578,
+      "managed_allocated_bytes_per_query": 7088.0
+    },
+    {
+      "tier": "large",
+      "mode": "pretrained",
+      "implementation": "native",
+      "build_median_ms": 54.7252,
+      "load_median_ms": 0.1373,
+      "query_median_us": 375.0,
+      "query_p95_us": 532.5200000000002,
+      "timed_calls_per_second": 2500.470791766262,
+      "recall_at_10": 0.9984375,
+      "cross_implementation_overlap_at_10": 1.0,
+      "index_bytes": 298207
+    },
+    {
+      "tier": "large",
+      "mode": "pretrained",
+      "implementation": "baseline",
+      "build_median_ms": 79.2988,
+      "load_median_ms": 21.3474,
+      "query_median_us": 279.70000000000005,
+      "query_p95_us": 358.265,
+      "timed_calls_per_second": 3464.0094827259586,
+      "recall_at_10": 0.9984375,
+      "cross_implementation_overlap_at_10": 1.0,
+      "index_bytes": 237578,
+      "managed_allocated_bytes_per_query": 7088.0
+    },
+    {
+      "tier": "large",
+      "mode": "trained-flat",
+      "implementation": "managed",
+      "build_median_ms": 93.959,
+      "load_median_ms": 22.2611,
+      "query_median_us": 278.8,
+      "query_p95_us": 376.96000000000004,
+      "timed_calls_per_second": 3449.6029183640694,
+      "recall_at_10": 0.7296875,
+      "cross_implementation_overlap_at_10": 1.0,
+      "index_bytes": 237578,
+      "managed_allocated_bytes_per_query": 7088.0
+    },
+    {
+      "tier": "large",
+      "mode": "trained-flat",
+      "implementation": "native",
+      "build_median_ms": 108.5799,
+      "load_median_ms": 0.14459999999999998,
+      "query_median_us": 374.95,
+      "query_p95_us": 419.85,
+      "timed_calls_per_second": 2650.294472562412,
+      "recall_at_10": 0.7296875,
+      "cross_implementation_overlap_at_10": 1.0,
+      "index_bytes": 298599
+    },
+    {
+      "tier": "large",
+      "mode": "trained-flat",
+      "implementation": "baseline",
+      "build_median_ms": 148.2621,
+      "load_median_ms": 22.1403,
+      "query_median_us": 280.25,
+      "query_p95_us": 370.19000000000005,
+      "timed_calls_per_second": 3447.324875896304,
+      "recall_at_10": 0.7296875,
+      "cross_implementation_overlap_at_10": 1.0,
+      "index_bytes": 237578,
+      "managed_allocated_bytes_per_query": 7088.0
+    },
+    {
+      "tier": "large",
+      "mode": "trained-ann",
+      "implementation": "managed",
+      "build_median_ms": 388.243,
+      "load_median_ms": 21.6182,
+      "query_median_us": 287.5,
+      "query_p95_us": 377.98000000000036,
+      "timed_calls_per_second": 3251.4212267002645,
+      "recall_at_10": 0.7296875,
+      "cross_implementation_overlap_at_10": 0.8546875,
+      "index_bytes": 237578,
+      "managed_allocated_bytes_per_query": 7088.0
+    },
+    {
+      "tier": "large",
+      "mode": "trained-ann",
+      "implementation": "native",
+      "build_median_ms": 230.1002,
+      "load_median_ms": 0.1347,
+      "query_median_us": 344.7,
+      "query_p95_us": 454.84000000000003,
+      "timed_calls_per_second": 2785.449854503768,
+      "recall_at_10": 0.7203125,
+      "cross_implementation_overlap_at_10": 0.8546875,
+      "index_bytes": 298739
+    },
+    {
+      "tier": "large",
+      "mode": "trained-ann",
+      "implementation": "baseline",
+      "build_median_ms": 482.2561,
+      "load_median_ms": 39.6889,
+      "query_median_us": 288.75,
+      "query_p95_us": 337.17500000000007,
+      "timed_calls_per_second": 3400.48584441502,
+      "recall_at_10": 0.7296875,
+      "cross_implementation_overlap_at_10": 0.8546875,
+      "index_bytes": 237578,
+      "managed_allocated_bytes_per_query": 7088.0
+    }
+  ]
+}

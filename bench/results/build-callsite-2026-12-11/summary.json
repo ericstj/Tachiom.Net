@@ -1,0 +1,201 @@
+{
+  "instrumentation": "call-site elapsed/current-thread allocations; nested graph scopes inclusive",
+  "results": [
+    {
+      "label": "before",
+      "tier": "small",
+      "mode": "pretrained",
+      "graphs": [
+        {
+          "stage": "routing",
+          "dimension": 16,
+          "vectors": 32,
+          "m": 32,
+          "construction_ef": 200,
+          "search_ef": 64
+        }
+      ],
+      "total_ms": 20.3841,
+      "total_allocated_bytes": 268644800,
+      "graph_build_ms": 18.1303,
+      "graph_allocated_bytes": 268457992,
+      "graph_time_percent": 89.76686112393504,
+      "graph_allocation_percent": 99.93046282675115,
+      "assignment_add_calls": 0,
+      "routing_add_calls": 32,
+      "assignment_add_ms": 0,
+      "routing_add_ms": 18.1185,
+      "assignment_add_allocated_bytes": 0,
+      "routing_add_allocated_bytes": 268456960,
+      "assignment_search_calls": 0,
+      "assignment_search_ms": 0,
+      "assignment_search_allocated_bytes": 0,
+      "assignment_search_time_percent": 0.0,
+      "assignment_search_allocation_percent": 0.0,
+      "max_add_allocated_bytes": 268435832
+    },
+    {
+      "label": "before",
+      "tier": "large",
+      "mode": "trained-ann",
+      "graphs": [
+        {
+          "stage": "assignment",
+          "dimension": 64,
+          "vectors": 128,
+          "m": 32,
+          "construction_ef": 200,
+          "search_ef": 16
+        },
+        {
+          "stage": "assignment",
+          "dimension": 64,
+          "vectors": 128,
+          "m": 32,
+          "construction_ef": 200,
+          "search_ef": 16
+        },
+        {
+          "stage": "assignment",
+          "dimension": 64,
+          "vectors": 128,
+          "m": 32,
+          "construction_ef": 200,
+          "search_ef": 16
+        },
+        {
+          "stage": "assignment",
+          "dimension": 64,
+          "vectors": 128,
+          "m": 32,
+          "construction_ef": 200,
+          "search_ef": 16
+        },
+        {
+          "stage": "routing",
+          "dimension": 64,
+          "vectors": 128,
+          "m": 32,
+          "construction_ef": 200,
+          "search_ef": 64
+        }
+      ],
+      "total_ms": 523.5102,
+      "total_allocated_bytes": 1369642000,
+      "graph_build_ms": 232.7701,
+      "graph_allocated_bytes": 1343141304,
+      "graph_time_percent": 44.463336148942275,
+      "graph_allocation_percent": 98.06513702120701,
+      "assignment_add_calls": 512,
+      "routing_add_calls": 128,
+      "assignment_add_ms": 193.5979,
+      "routing_add_ms": 38.7901,
+      "assignment_add_allocated_bytes": 1074508808,
+      "routing_add_allocated_bytes": 268627336,
+      "assignment_search_calls": 40950,
+      "assignment_search_ms": 234.7346,
+      "assignment_search_allocated_bytes": 14414400,
+      "assignment_search_time_percent": 44.83859149258218,
+      "assignment_search_allocation_percent": 1.0524209976037533,
+      "max_add_allocated_bytes": 268435832
+    },
+    {
+      "label": "after",
+      "tier": "small",
+      "mode": "pretrained",
+      "graphs": [
+        {
+          "stage": "routing",
+          "dimension": 16,
+          "vectors": 32,
+          "m": 32,
+          "construction_ef": 200,
+          "search_ef": 64
+        }
+      ],
+      "total_ms": 2.0379,
+      "total_allocated_bytes": 212440,
+      "graph_build_ms": 0.1052,
+      "graph_allocated_bytes": 25632,
+      "graph_time_percent": 5.267110599309067,
+      "graph_allocation_percent": 12.065524383355301,
+      "assignment_add_calls": 0,
+      "routing_add_calls": 32,
+      "assignment_add_ms": 0,
+      "routing_add_ms": 0.1006,
+      "assignment_add_allocated_bytes": 0,
+      "routing_add_allocated_bytes": 24600,
+      "assignment_search_calls": 0,
+      "assignment_search_ms": 0,
+      "assignment_search_allocated_bytes": 0,
+      "assignment_search_time_percent": 0.0,
+      "assignment_search_allocation_percent": 0.0,
+      "max_add_allocated_bytes": 5080
+    },
+    {
+      "label": "after",
+      "tier": "large",
+      "mode": "trained-ann",
+      "graphs": [
+        {
+          "stage": "assignment",
+          "dimension": 64,
+          "vectors": 128,
+          "m": 32,
+          "construction_ef": 200,
+          "search_ef": 16
+        },
+        {
+          "stage": "assignment",
+          "dimension": 64,
+          "vectors": 128,
+          "m": 32,
+          "construction_ef": 200,
+          "search_ef": 16
+        },
+        {
+          "stage": "assignment",
+          "dimension": 64,
+          "vectors": 128,
+          "m": 32,
+          "construction_ef": 200,
+          "search_ef": 16
+        },
+        {
+          "stage": "assignment",
+          "dimension": 64,
+          "vectors": 128,
+          "m": 32,
+          "construction_ef": 200,
+          "search_ef": 16
+        },
+        {
+          "stage": "routing",
+          "dimension": 64,
+          "vectors": 128,
+          "m": 32,
+          "construction_ef": 200,
+          "search_ef": 64
+        }
+      ],
+      "total_ms": 412.0233,
+      "total_allocated_bytes": 27772128,
+      "graph_build_ms": 111.6393,
+      "graph_allocated_bytes": 1271584,
+      "graph_time_percent": 27.095385139626813,
+      "graph_allocation_percent": 4.578633657456858,
+      "assignment_add_calls": 512,
+      "routing_add_calls": 128,
+      "assignment_add_ms": 90.5289,
+      "routing_add_ms": 21.8371,
+      "assignment_add_allocated_bytes": 1013032,
+      "routing_add_allocated_bytes": 253392,
+      "assignment_search_calls": 40950,
+      "assignment_search_ms": 245.2642,
+      "assignment_search_allocated_bytes": 14414400,
+      "assignment_search_time_percent": 58.89917731045754,
+      "assignment_search_allocation_percent": 51.902396532235485,
+      "max_add_allocated_bytes": 40920
+    }
+  ]
+}

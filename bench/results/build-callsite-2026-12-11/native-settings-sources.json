@@ -1,0 +1,42 @@
+[
+  {
+    "sha256": "042A925EE6452BE472B9B2E21366270ACF3F989276FB3C47E082383B59F0E6B8",
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\bench\\native.rs"
+  },
+  {
+    "sha256": "8DA3F1CE8A2500B69964C0592554C91C44E67BF5D0694632D788237AE23F73B4",
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\bench\\native-build-profile.rs"
+  },
+  {
+    "sha256": "471AF87AF599694F73DFFAC10BF66578396131629245454A21EE3D91D71AF78B",
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\.upstream\\src\\kmeans.rs"
+  },
+  {
+    "sha256": "91BD9A30D7672A3B5D1EDD0477C0E7723E22163F5874EB746804B5250116E84C",
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\.upstream\\src\\solver.rs"
+  },
+  {
+    "sha256": "41D12246954CC5C3FAF1D277963D1409F38F1E33BEB1CFB37434D1F4C85BC8D6",
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\.upstream\\src\\tachiom.rs"
+  },
+  {
+    "sha256": "4510343ACEFF1ACF59258539BE050AAE896B0100692B5E756BACA0DDD923AD11",
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\.upstream\\Cargo.lock"
+  },
+  {
+    "sha256": "D11151B9695BC4DC9CD029416EC5E901463176DDD2E704C8C8ECBEB41FFE6269",
+    "path": "C:\\Users\\ericstj\\.cargo\\git\\checkouts\\vectorium-889b5e00252fd666\\1ac1b82\\src\\clustering\\kmeans.rs"
+  },
+  {
+    "sha256": "DC2970063EA35E40966D99B0AFF22691265922C81F6EDAD91F79D701934AEB18",
+    "path": "C:\\Users\\ericstj\\.cargo\\git\\checkouts\\vectorium-889b5e00252fd666\\1ac1b82\\src\\clustering\\lloyd.rs"
+  },
+  {
+    "sha256": "073FA94B27D331D6F52B31C5F9A4CB5495E733385D21679957503D290398B771",
+    "path": "C:\\Users\\ericstj\\.cargo\\git\\checkouts\\vectorium-889b5e00252fd666\\1ac1b82\\src\\clustering\\index_assign.rs"
+  },
+  {
+    "sha256": "C0CF86F9372B2ED560BCFDCA94239282CBF6D5C46BDA823206FA0C42F405B1A1",
+    "path": "C:\\Users\\ericstj\\.cargo\\git\\checkouts\\kannolo-808ba9745c45355c\\8757ca3\\src\\indexes\\hnsw.rs"
+  }
+]

@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Optimize>true</Optimize>
+    <RootNamespace>TachiomNet</RootNamespace>
+    <PackageId>Tachiom.Net</PackageId>
+    <Version>0.1.0-dev</Version>
+    <Authors>ericstj</Authors>
+    <Description>Unofficial managed TACHIOM token-aware clustering and hierarchical residual product-quantized late-interaction retrieval.</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageTags>tachiom;multivector;late-interaction;product-quantization;retrieval</PackageTags>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <EnablePackageValidation>true</EnablePackageValidation>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Hnsw.Net" Condition="'$(HnswNetProject)' == ''" />
+    <ProjectReference Include="$(HnswNetProject)" Condition="'$(HnswNetProject)' != ''" />
+    <PackageReference Include="System.Numerics.Tensors" />
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+    <None Include="..\..\LICENSE" Pack="true" PackagePath="\" />
+    <None Include="..\..\THIRD-PARTY-NOTICES.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Tachiom.Net.Tests" />
+  </ItemGroup>
+</Project>

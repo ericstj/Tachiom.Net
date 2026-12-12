@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Optimize>true</Optimize>
+    <IsPackable>false</IsPackable>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs;BuildProbe.cs" />
+    <Compile Include="..\..\src\Tachiom.Net\*.cs" Exclude="..\..\src\Tachiom.Net\TachiomIndex.cs;..\..\src\Tachiom.Net\CentroidAssignment.cs" />
+    <Compile Include="..\..\artifacts\build-profile-src\*.cs" />
+    <Reference Include="Hnsw.Net">
+      <HintPath>$(HnswProfileDirectory)\Hnsw.Net.dll</HintPath>
+    </Reference>
+    <Reference Include="$(HnswProfileDirectory)\Microsoft.Extensions*.dll" />
+    <PackageReference Include="System.Numerics.Tensors" />
+  </ItemGroup>
+</Project>

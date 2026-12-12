@@ -1,0 +1,14 @@
+[
+  {
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\bench\\results\\2026-12-11-i7-13800h-growth\\sources.json",
+    "sha256": "18302DCC45A1C2B7045AEF6B9B035DE3C86685E1510C10CF624664C12BD15637"
+  },
+  {
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\bench\\results\\2026-12-11-i7-13800h\\sources.json",
+    "sha256": "A3A2B98AC43112E277705ED1149AE38EAC3B86B0DC9A51C4CB0583FC33CCBAD0"
+  },
+  {
+    "path": "C:\\src\\ericstj\\Tachiom.Net\\bench\\results\\2026-12-11-i7-13800h-optimized-dense\\sources.json",
+    "sha256": "455F22F9B7006D7E60F30C3BEF83AA87F98F527241641E1A986741F5A8BB2C78"
+  }
+]

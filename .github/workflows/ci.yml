@@ -1,0 +1,34 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      HnswNetProject: ${{ github.workspace }}/.upstream/Hnsw.Net/src/Hnsw.Net/Hnsw.Net.csproj
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/checkout@v6
+        with:
+          repository: ericstj/Hnsw.Net
+          ref: 7ea2a189c11d557fdc0cd48a8cc99927cccf6562
+          path: .upstream/Hnsw.Net
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: 10.0.x
+      - run: dotnet restore Tachiom.Net.sln
+      - run: dotnet build Tachiom.Net.sln -c Release --no-restore
+      - run: dotnet test Tachiom.Net.sln -c Release --no-build
+      - run: dotnet format Tachiom.Net.sln --verify-no-changes --no-restore
+      - run: dotnet pack src/Tachiom.Net/Tachiom.Net.csproj -c Release --no-build -o artifacts
+      - run: dotnet pack "$HnswNetProject" -c Release --no-build -o "$GITHUB_WORKSPACE/artifacts"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: packages
+          path: artifacts/*
